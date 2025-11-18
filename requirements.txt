@@ -1,0 +1,24 @@
+# --- LangChain Core Packages ---
+langchain==0.2.5
+langchain-core==0.2.7
+langchain-community==0.2.5
+
+# --- Modular LangChain Add-ons ---
+langchain-text-splitters==0.2.1
+langchain-huggingface==0.0.3
+
+# --- Vector Store ---
+chromadb==0.5.3
+
+# --- Embeddings / Transformers (bumped) ---
+sentence-transformers>=2.6.0
+transformers==4.41.2
+huggingface-hub==0.23.0
+
+# --- Torch & Numeric ---
+torch==2.1.2
+numpy==1.26.4
+
+# --- Misc ---
+pydantic==2.7.1
+typing_extensions==4.11.0
